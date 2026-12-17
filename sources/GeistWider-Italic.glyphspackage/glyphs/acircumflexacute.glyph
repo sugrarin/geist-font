@@ -14,7 +14,7 @@ pos = (102,0);
 ref = circumflexcomb_acutecomb;
 }
 );
-width = 528;
+width = 520;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -27,7 +27,7 @@ pos = (72,0);
 ref = circumflexcomb_acutecomb;
 }
 );
-width = 557;
+width = 549;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -40,7 +40,7 @@ pos = (60,0);
 ref = circumflexcomb_acutecomb;
 }
 );
-width = 610;
+width = 605;
 }
 );
 unicode = 7845;

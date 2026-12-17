@@ -14,7 +14,7 @@ pos = (97,0);
 ref = dieresiscomb;
 }
 );
-width = 528;
+width = 520;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -27,7 +27,7 @@ pos = (42,0);
 ref = dieresiscomb;
 }
 );
-width = 610;
+width = 605;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -40,7 +40,7 @@ pos = (71,0);
 ref = dieresiscomb;
 }
 );
-width = 557;
+width = 549;
 }
 );
 unicode = 228;

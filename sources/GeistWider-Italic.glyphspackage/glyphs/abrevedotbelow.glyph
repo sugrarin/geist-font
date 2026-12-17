@@ -18,7 +18,7 @@ pos = (78,0);
 ref = brevecomb;
 }
 );
-width = 528;
+width = 520;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -35,7 +35,7 @@ pos = (69,0);
 ref = brevecomb;
 }
 );
-width = 557;
+width = 549;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -52,7 +52,7 @@ pos = (76,0);
 ref = brevecomb;
 }
 );
-width = 610;
+width = 605;
 }
 );
 unicode = 7863;

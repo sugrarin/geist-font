@@ -127,7 +127,7 @@ nodes = (
 );
 }
 );
-width = 550;
+width = 542;
 },
 {
 anchors = (
@@ -252,7 +252,7 @@ nodes = (
 );
 }
 );
-width = 641;
+width = 635;
 },
 {
 anchors = (
@@ -377,10 +377,9 @@ nodes = (
 );
 }
 );
-width = 575;
+width = 567;
 }
 );
 metricLeft = "=o-5";
-metricRight = n;
 unicode = 97;
 }
