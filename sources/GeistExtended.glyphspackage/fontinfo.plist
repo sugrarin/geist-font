@@ -2120,6 +2120,7 @@ percent = 10;
 "@MMK_R_v" = -82;
 "@MMK_R_x" = -31;
 "@MMK_R_z" = -41;
+"@MMK_R_el-cy" = -30;
 };
 "@MMK_L_z" = {
 "@MMK_R_V" = -31;
@@ -3001,6 +3002,7 @@ percent = 10;
 "@MMK_R_v" = -72;
 "@MMK_R_x" = -41;
 "@MMK_R_z" = -31;
+"@MMK_R_el-cy" = -35;
 };
 "@MMK_L_z" = {
 "@MMK_R_V" = -31;
@@ -3883,6 +3885,7 @@ percent = 20;
 "@MMK_R_v" = -72;
 "@MMK_R_x" = -52;
 "@MMK_R_z" = -41;
+"@MMK_R_el-cy" = -40;
 };
 "@MMK_L_z" = {
 "@MMK_R_V" = -31;
