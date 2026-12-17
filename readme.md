@@ -18,9 +18,13 @@ The a without a tail (`ss01`), round dots (`ss08`) and alternate 0 and 1 (`ss09`
 
 ![A quaint jiffy at 10:01! set with the original and the new default shapes](./documentation/geist-wider/sets.png)
 
+Colons, semicolons, hyphens, en dashes and the signs + − × = are raised to the middle of the cap height between figures or capitals, with or without a space: 10:30, 2 + 2 = 4, COVID-19. The `case` feature raises them everywhere.
+
+![10:30–12:00 2 + 2 = 4 COVID-19 set in Geist Sans and in Geist Wider](./documentation/geist-wider/signs.png)
+
 ## Installation
 
-Download `GeistWider-1.0.0.zip` from the [Geist Wider release](https://github.com/sugrarin/geist-font/releases/latest). It holds static OTF and TTF files for desktop apps, variable TTF files, and WOFF2 files for the web.
+Download the archive from the [Geist Wider release](https://github.com/sugrarin/geist-font/releases/latest). It holds static OTF and TTF files for desktop apps, variable TTF files, and WOFF2 files for the web.
 
 ```css
 @font-face {
