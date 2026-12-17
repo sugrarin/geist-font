@@ -11,7 +11,7 @@ ref = y;
 },
 {
 alignment = -1;
-pos = (288,0);
+pos = (286,-4);
 ref = dotbelowcomb;
 }
 );
@@ -46,7 +46,5 @@ ref = dotbelowcomb;
 width = 620;
 }
 );
-metricLeft = y;
-metricRight = y;
 unicode = 7925;
 }

@@ -24,11 +24,11 @@ nodes = (
 },
 {
 pos = (207,146);
-ref = period.ss08;
+ref = period;
 },
 {
 pos = (207,523);
-ref = period.ss08;
+ref = period;
 }
 );
 };
@@ -109,12 +109,12 @@ nodes = (
 {
 alignment = -1;
 pos = (169,35);
-ref = period.ss08;
+ref = period;
 },
 {
 alignment = -1;
 pos = (169,480);
-ref = period.ss08;
+ref = period;
 }
 );
 };
@@ -187,12 +187,12 @@ nodes = (
 {
 alignment = -1;
 pos = (190,93);
-ref = period.ss08;
+ref = period;
 },
 {
 alignment = -1;
 pos = (190,466);
-ref = period.ss08;
+ref = period;
 }
 );
 };

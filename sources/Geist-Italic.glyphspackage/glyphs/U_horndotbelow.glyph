@@ -11,7 +11,7 @@ ref = Uhorn;
 },
 {
 pos = (271,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 }
 );
 width = 683;
@@ -24,7 +24,7 @@ ref = Uhorn;
 },
 {
 pos = (267,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 }
 );
 width = 712;
@@ -37,7 +37,7 @@ ref = Uhorn;
 },
 {
 pos = (255,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 }
 );
 width = 735;

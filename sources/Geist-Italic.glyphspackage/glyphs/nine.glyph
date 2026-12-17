@@ -324,6 +324,6 @@ width = 600;
 }
 );
 metricLeft = "=zero-10";
-metricRight = zero;
+metricRight = zero.ss09;
 unicode = 57;
 }

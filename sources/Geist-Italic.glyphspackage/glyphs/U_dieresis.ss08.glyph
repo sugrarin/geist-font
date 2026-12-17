@@ -10,7 +10,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (222,180);
+pos = (246,180);
 ref = dieresiscomb.ss08;
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (165,170);
+pos = (156,170);
 ref = dieresiscomb.ss08;
 }
 );
@@ -36,7 +36,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (212,180);
+pos = (218,180);
 ref = dieresiscomb.ss08;
 }
 );

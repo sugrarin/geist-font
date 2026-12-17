@@ -11,7 +11,7 @@ ref = ohorn;
 },
 {
 pos = (216,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 }
 );
 width = 566;
@@ -24,7 +24,7 @@ ref = ohorn;
 },
 {
 pos = (208,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 }
 );
 width = 590;
@@ -37,7 +37,7 @@ ref = ohorn;
 },
 {
 pos = (224,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 }
 );
 width = 667;

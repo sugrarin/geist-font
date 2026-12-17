@@ -11,7 +11,7 @@ ref = y;
 },
 {
 alignment = -1;
-pos = (286,-4);
+pos = (288,0);
 ref = dotbelowcomb.ss08;
 }
 );
@@ -46,4 +46,6 @@ ref = dotbelowcomb.ss08;
 width = 620;
 }
 );
+metricLeft = y;
+metricRight = y;
 }

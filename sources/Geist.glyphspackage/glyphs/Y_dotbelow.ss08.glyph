@@ -1,7 +1,7 @@
 {
 glyphname = Ydotbelow.ss08;
-kernLeft = V;
-kernRight = V;
+kernLeft = Y;
+kernRight = Y;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -10,7 +10,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (203,0);
+pos = (212,0);
 ref = dotbelowcomb.ss08;
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (201,0);
+pos = (209,0);
 ref = dotbelowcomb.ss08;
 }
 );

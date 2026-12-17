@@ -5,21 +5,9 @@ kernLeft = colon;
 kernRight = colon;
 layers = (
 {
-background = {
-shapes = (
-{
-pos = (46,0);
-ref = period;
-},
-{
-pos = (46,363);
-ref = period;
-}
-);
-};
 guides = (
 {
-pos = (293,467);
+pos = (248,413);
 }
 );
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -33,23 +21,9 @@ pos = (46,413);
 ref = period;
 }
 );
-width = 251;
+width = 260;
 },
 {
-background = {
-shapes = (
-{
-alignment = -1;
-pos = (30,0);
-ref = period;
-},
-{
-alignment = -1;
-pos = (30,302);
-ref = period;
-}
-);
-};
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
@@ -59,27 +33,13 @@ ref = period;
 },
 {
 alignment = -1;
-pos = (30,332);
+pos = (30,337);
 ref = period;
 }
 );
-width = 320;
+width = 332;
 },
 {
-background = {
-shapes = (
-{
-alignment = -1;
-pos = (48,0);
-ref = period;
-},
-{
-alignment = -1;
-pos = (48,353);
-ref = period;
-}
-);
-};
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
@@ -89,14 +49,14 @@ ref = period;
 },
 {
 alignment = -1;
-pos = (48,393);
+pos = (48,395);
 ref = period;
 }
 );
-width = 297;
+width = 312;
 }
 );
-metricLeft = H;
-metricRight = H;
+metricLeft = colon.ss08;
+metricRight = colon.ss08;
 unicode = 58;
 }

@@ -10,8 +10,8 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (-6,0);
-ref = dieresiscomb.narrow;
+pos = (-53,0);
+ref = dieresiscomb;
 }
 );
 width = 206;
@@ -23,8 +23,8 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (-14,0);
-ref = dieresiscomb.narrow;
+pos = (-79,0);
+ref = dieresiscomb;
 }
 );
 width = 315;
@@ -36,8 +36,8 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (-26,0);
-ref = dieresiscomb.narrow;
+pos = (-56,0);
+ref = dieresiscomb;
 }
 );
 width = 251;

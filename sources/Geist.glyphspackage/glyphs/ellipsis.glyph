@@ -11,15 +11,15 @@ shapes = (
 ref = period;
 },
 {
-pos = (185,0);
+pos = (186,0);
 ref = period;
 },
 {
-pos = (370,0);
+pos = (372,0);
 ref = period;
 }
 );
-width = 529;
+width = 540;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -30,16 +30,16 @@ ref = period;
 },
 {
 alignment = -1;
-pos = (259,0);
+pos = (248,0);
 ref = period;
 },
 {
 alignment = -1;
-pos = (518,0);
+pos = (496,0);
 ref = period;
 }
 );
-width = 778;
+width = 768;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -50,16 +50,16 @@ ref = period;
 },
 {
 alignment = -1;
-pos = (185,0);
+pos = (188,0);
 ref = period;
 },
 {
 alignment = -1;
-pos = (370,0);
+pos = (376,0);
 ref = period;
 }
 );
-width = 571;
+width = 592;
 }
 );
 metricLeft = o;

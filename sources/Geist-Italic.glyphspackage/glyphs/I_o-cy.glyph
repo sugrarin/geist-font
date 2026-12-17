@@ -8,40 +8,40 @@ layers = (
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
-ref = E;
+ref = "Ie-cy";
 },
 {
-pos = (221,180);
+pos = (177,180);
 ref = dieresiscomb;
 }
 );
 width = 591;
 },
 {
-layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
-shapes = (
-{
-ref = E;
-},
-{
-pos = (126,170);
-ref = dieresiscomb;
-}
-);
-width = 654;
-},
-{
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
-ref = E;
+ref = "Ie-cy";
 },
 {
-pos = (188,180);
+pos = (166,180);
 ref = dieresiscomb;
 }
 );
 width = 622;
+},
+{
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+ref = "Ie-cy";
+},
+{
+pos = (128,170);
+ref = dieresiscomb;
+}
+);
+width = 654;
 }
 );
 unicode = 1025;

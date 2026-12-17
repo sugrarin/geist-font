@@ -1,7 +1,7 @@
 {
 glyphname = aogonek;
 kernLeft = a;
-kernRight = l;
+kernRight = n;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -11,11 +11,11 @@ ref = a;
 },
 {
 anchor = ogonek;
-pos = (364,0);
+pos = (298,0);
 ref = ogonekcomb;
 }
 );
-width = 544;
+width = 528;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -25,11 +25,11 @@ ref = a;
 },
 {
 anchor = ogonek;
-pos = (357,0);
+pos = (303,0);
 ref = ogonekcomb;
 }
 );
-width = 621;
+width = 610;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -39,11 +39,11 @@ ref = a;
 },
 {
 anchor = ogonek;
-pos = (343,0);
+pos = (283,0);
 ref = ogonekcomb;
 }
 );
-width = 560;
+width = 557;
 }
 );
 unicode = 261;

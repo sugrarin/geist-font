@@ -10,7 +10,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (33,0);
+pos = (24,0);
 ref = dotaccentcomb;
 },
 {
@@ -28,7 +28,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (23,0);
+pos = (29,0);
 ref = dotaccentcomb;
 },
 {
@@ -46,7 +46,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (35,0);
+pos = (32,0);
 ref = dotaccentcomb;
 },
 {

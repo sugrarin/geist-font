@@ -285,7 +285,7 @@ pos = (508,540);
 background = {
 shapes = (
 {
-ref = a;
+ref = a.ss01;
 }
 );
 };
@@ -411,7 +411,7 @@ ref = e;
 width = 947;
 }
 );
-metricLeft = a;
+metricLeft = a.ss01;
 metricRight = e;
 unicode = 230;
 }

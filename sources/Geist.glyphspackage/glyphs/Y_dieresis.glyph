@@ -1,7 +1,7 @@
 {
 glyphname = Ydieresis;
-kernLeft = Y;
-kernRight = Y;
+kernLeft = V;
+kernRight = V;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -10,7 +10,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (148,180);
+pos = (123,180);
 ref = dieresiscomb;
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (102,170);
+pos = (108,170);
 ref = dieresiscomb;
 }
 );
@@ -36,7 +36,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (122,180);
+pos = (115,180);
 ref = dieresiscomb;
 }
 );

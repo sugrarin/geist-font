@@ -323,7 +323,7 @@ nodes = (
 width = 598;
 }
 );
-metricLeft = zero;
+metricLeft = zero.ss09;
 metricRight = "=zero-10";
 unicode = 54;
 }

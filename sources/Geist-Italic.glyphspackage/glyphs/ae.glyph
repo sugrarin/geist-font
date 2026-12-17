@@ -520,7 +520,7 @@ ref = e;
 width = 921;
 }
 );
-metricLeft = a;
+metricLeft = a.ss01;
 metricRight = e;
 unicode = 230;
 }

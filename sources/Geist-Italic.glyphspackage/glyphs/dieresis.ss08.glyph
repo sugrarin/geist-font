@@ -16,7 +16,7 @@ shapes = (
 ref = dieresiscomb.ss08;
 }
 );
-width = 312;
+width = 263;
 },
 {
 background = {
@@ -35,7 +35,7 @@ alignment = -1;
 ref = dieresiscomb.ss08;
 }
 );
-width = 473;
+width = 487;
 },
 {
 background = {
@@ -54,7 +54,7 @@ alignment = -1;
 ref = dieresiscomb.ss08;
 }
 );
-width = 364;
+width = 351;
 }
 );
 metricLeft = o;

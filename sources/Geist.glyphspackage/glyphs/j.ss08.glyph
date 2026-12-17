@@ -1,36 +1,58 @@
 {
 glyphname = j.ss08;
-kernLeft = b;
+kernLeft = j;
 kernRight = d;
 layers = (
 {
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (67,0);
+ref = dotaccentcomb.ss08;
+}
+);
+};
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
 ref = jdotless;
 },
 {
-pos = (58,0);
+pos = (67,0);
 ref = dotaccentcomb.ss08;
 }
 );
 width = 237;
 },
 {
+background = {
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (100,10);
+ref = dotaccentcomb.ss08;
+}
+);
+};
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
 ref = jdotless;
 },
 {
-pos = (107,0);
+pos = (101,0);
 ref = dotaccentcomb.ss08;
 }
 );
 width = 390;
 },
 {
-layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
+background = {
 shapes = (
 {
 ref = jdotless;
@@ -40,7 +62,19 @@ pos = (51,0);
 ref = dotaccentcomb.ss08;
 }
 );
+};
+layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (54,0);
+ref = dotaccentcomb.ss08;
+}
+);
 width = 268;
 }
 );
+color = 4;
 }

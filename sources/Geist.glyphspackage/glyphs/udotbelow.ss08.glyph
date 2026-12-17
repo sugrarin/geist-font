@@ -10,7 +10,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (210,0);
+pos = (219,0);
 ref = dotbelowcomb.ss08;
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (197,0);
+pos = (205,0);
 ref = dotbelowcomb.ss08;
 }
 );

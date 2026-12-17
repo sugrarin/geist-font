@@ -11,7 +11,7 @@ ref = A;
 },
 {
 pos = (238,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 },
 {
 pos = (196,180);
@@ -28,7 +28,7 @@ ref = A;
 },
 {
 pos = (248,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 },
 {
 pos = (193,180);
@@ -45,7 +45,7 @@ ref = A;
 },
 {
 pos = (279,0);
-ref = dotbelowcomb;
+ref = dotbelowcomb.ss08;
 },
 {
 pos = (204,170);

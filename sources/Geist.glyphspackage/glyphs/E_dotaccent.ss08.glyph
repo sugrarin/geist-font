@@ -10,7 +10,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (239,180);
+pos = (248,180);
 ref = dotaccentcomb.ss08;
 }
 );
@@ -23,7 +23,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (209,170);
+pos = (203,170);
 ref = dotaccentcomb.ss08;
 }
 );
@@ -36,7 +36,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (236,180);
+pos = (239,180);
 ref = dotaccentcomb.ss08;
 }
 );

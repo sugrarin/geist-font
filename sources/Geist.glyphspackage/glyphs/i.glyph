@@ -1,76 +1,42 @@
 {
-color = 4;
 glyphname = i;
 kernLeft = b;
 kernRight = d;
 layers = (
 {
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (36,0);
-ref = dotaccentcomb;
-}
-);
-};
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
 ref = idotless;
 },
 {
-pos = (36,0);
+pos = (27,0);
 ref = dotaccentcomb;
 }
 );
 width = 206;
 },
 {
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (25,10);
-ref = dotaccentcomb;
-}
-);
-};
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
 ref = idotless;
 },
 {
-pos = (26,0);
+pos = (32,0);
 ref = dotaccentcomb;
 }
 );
 width = 315;
 },
 {
-background = {
-shapes = (
-{
-ref = idotless;
-},
-{
-pos = (35,0);
-ref = dotaccentcomb;
-}
-);
-};
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
 ref = idotless;
 },
 {
-pos = (38,0);
+pos = (35,0);
 ref = dotaccentcomb;
 }
 );

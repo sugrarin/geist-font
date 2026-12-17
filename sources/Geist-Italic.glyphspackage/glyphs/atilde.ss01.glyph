@@ -1,23 +1,10 @@
 {
 glyphname = atilde.ss01;
 kernLeft = a;
-kernRight = n;
+kernRight = l;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
-shapes = (
-{
-ref = a.ss01;
-},
-{
-pos = (66,0);
-ref = tildecomb;
-}
-);
-width = 528;
-},
-{
-layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
 ref = a.ss01;
@@ -27,7 +14,20 @@ pos = (67,0);
 ref = tildecomb;
 }
 );
-width = 610;
+width = 544;
+},
+{
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+ref = a.ss01;
+},
+{
+pos = (91,0);
+ref = tildecomb;
+}
+);
+width = 621;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (59,0);
+pos = (84,0);
 ref = tildecomb;
 }
 );
-width = 557;
+width = 560;
 }
 );
 }

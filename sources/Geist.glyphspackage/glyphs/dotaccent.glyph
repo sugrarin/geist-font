@@ -7,7 +7,7 @@ background = {
 anchors = (
 {
 name = _top;
-pos = (67,530);
+pos = (70,530);
 }
 );
 shapes = (
@@ -22,14 +22,14 @@ shapes = (
 ref = dotaccentcomb;
 }
 );
-width = 134;
+width = 152;
 },
 {
 background = {
 anchors = (
 {
 name = _top;
-pos = (135,530);
+pos = (114,530);
 }
 );
 shapes = (
@@ -43,17 +43,18 @@ ref = dotaccentcomb;
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
+alignment = -1;
 ref = dotaccentcomb;
 }
 );
-width = 264;
+width = 252;
 },
 {
 background = {
 anchors = (
 {
 name = _top;
-pos = (97,530);
+pos = (96,530);
 }
 );
 shapes = (
@@ -67,10 +68,11 @@ ref = dotaccentcomb;
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
+alignment = -1;
 ref = dotaccentcomb;
 }
 );
-width = 176;
+width = 184;
 }
 );
 metricLeft = o;

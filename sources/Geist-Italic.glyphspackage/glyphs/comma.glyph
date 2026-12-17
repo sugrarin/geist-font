@@ -125,7 +125,7 @@ nodes = (
 width = 173;
 }
 );
-metricLeft = period;
-metricRight = period;
+metricLeft = period.ss08;
+metricRight = period.ss08;
 unicode = 44;
 }
