@@ -13,14 +13,14 @@ ref = "ustraight-cy";
 {
 closed = 1;
 nodes = (
-(388,0,l),
-(394,28,l),
+(400,0,l),
+(406,28,l),
 (-6,28,l),
 (-12,0,l)
 );
 }
 );
-width = 490;
+width = 505;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -31,14 +31,14 @@ ref = "ustraight-cy";
 {
 closed = 1;
 nodes = (
-(542,0,l),
-(572,140,l),
+(558,0,l),
+(588,140,l),
 (32,140,l),
 (2,0,l)
 );
 }
 );
-width = 660;
+width = 680;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -49,14 +49,14 @@ ref = "ustraight-cy";
 {
 closed = 1;
 nodes = (
-(434,0,l),
-(450,74,l),
+(447,0,l),
+(463,74,l),
 (10,74,l),
 (-6,0,l)
 );
 }
 );
-width = 544;
+width = 560;
 }
 );
 metricLeft = v;

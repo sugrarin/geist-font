@@ -10,27 +10,14 @@ shapes = (
 ref = a;
 },
 {
-pos = (200,0);
+pos = (208,0);
 ref = acutecomb;
 }
 );
-width = 539;
+width = 555;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
-shapes = (
-{
-ref = a;
-},
-{
-pos = (188,0);
-ref = acutecomb;
-}
-);
-width = 623;
-},
-{
-layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
 ref = a;
@@ -40,7 +27,20 @@ pos = (197,0);
 ref = acutecomb;
 }
 );
-width = 551;
+width = 642;
+},
+{
+layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
+shapes = (
+{
+ref = a;
+},
+{
+pos = (205,0);
+ref = acutecomb;
+}
+);
+width = 568;
 }
 );
 unicode = 225;

@@ -10,16 +10,16 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (32,0);
+pos = (33,0);
 ref = dotaccentcomb;
 },
 {
 anchor = ogonek;
-pos = (-26,0);
+pos = (-24,0);
 ref = ogonekcomb;
 }
 );
-width = 200;
+width = 206;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -28,16 +28,16 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (20,0);
+pos = (23,0);
 ref = dotaccentcomb;
 },
 {
 anchor = ogonek;
-pos = (4,0);
+pos = (10,0);
 ref = ogonekcomb;
 }
 );
-width = 306;
+width = 315;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -46,16 +46,16 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (33,0);
+pos = (35,0);
 ref = dotaccentcomb;
 },
 {
 anchor = ogonek;
-pos = (-25,0);
+pos = (-22,0);
 ref = ogonekcomb;
 }
 );
-width = 244;
+width = 251;
 }
 );
 unicode = 303;

@@ -13,11 +13,11 @@ ref = "softsign-cy";
 },
 {
 alignment = -1;
-pos = (460,0);
+pos = (474,0);
 ref = idotless;
 }
 );
-width = 660;
+width = 680;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -28,11 +28,11 @@ ref = "softsign-cy";
 },
 {
 alignment = -1;
-pos = (574,0);
+pos = (591,0);
 ref = idotless;
 }
 );
-width = 880;
+width = 906;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -43,11 +43,11 @@ ref = "softsign-cy";
 },
 {
 alignment = -1;
-pos = (472,0);
+pos = (486,0);
 ref = idotless;
 }
 );
-width = 716;
+width = 737;
 }
 );
 metricLeft = "softsign-cy";

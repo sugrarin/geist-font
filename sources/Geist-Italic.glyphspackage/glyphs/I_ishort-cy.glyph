@@ -11,11 +11,11 @@ shapes = (
 ref = "Ii-cy";
 },
 {
-pos = (220,180);
+pos = (229,180);
 ref = "brevecomb-cy";
 }
 );
-width = 710;
+width = 731;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -24,11 +24,11 @@ shapes = (
 ref = "Ii-cy";
 },
 {
-pos = (187,170);
+pos = (197,170);
 ref = "brevecomb-cy";
 }
 );
-width = 755;
+width = 778;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -37,11 +37,11 @@ shapes = (
 ref = "Ii-cy";
 },
 {
-pos = (220,180);
+pos = (229,180);
 ref = "brevecomb-cy";
 }
 );
-width = 743;
+width = 765;
 }
 );
 unicode = 1049;

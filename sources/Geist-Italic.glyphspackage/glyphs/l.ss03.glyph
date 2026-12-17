@@ -8,48 +8,48 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (56,0);
+pos = (58,0);
 },
 {
 name = center;
-pos = (130,348);
+pos = (132,348);
 },
 {
 name = top;
-pos = (206,710);
+pos = (208,710);
 },
 {
 name = topright;
-pos = (233,530);
+pos = (237,530);
 }
 );
 background = {
 anchors = (
 {
 name = bottom;
-pos = (56,0);
+pos = (58,0);
 },
 {
 name = center;
-pos = (130,348);
+pos = (132,348);
 },
 {
 name = top;
-pos = (206,710);
+pos = (208,710);
 },
 {
 name = topright;
-pos = (233,530);
+pos = (237,530);
 }
 );
 shapes = (
 {
 closed = 1;
 nodes = (
-(71,0,l),
-(221,710,l),
-(191,710,l),
-(41,0,l)
+(73,0,l),
+(223,710,l),
+(192,710,l),
+(42,0,l)
 );
 }
 );
@@ -59,59 +59,59 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(71,0,l),
-(221,710,l),
-(191,710,l),
-(41,0,l)
+(73,0,l),
+(223,710,l),
+(192,710,l),
+(42,0,l)
 );
 }
 );
-width = 223;
+width = 230;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (103,0);
+pos = (106,0);
 },
 {
 name = center;
-pos = (183,380);
+pos = (186,380);
 },
 {
 name = top;
-pos = (253,710);
+pos = (256,710);
 },
 {
 name = topright;
-pos = (322,530);
+pos = (328,530);
 }
 );
 background = {
 anchors = (
 {
 name = bottom;
-pos = (103,0);
+pos = (106,0);
 },
 {
 name = center;
-pos = (183,380);
+pos = (186,380);
 },
 {
 name = top;
-pos = (253,710);
+pos = (256,710);
 },
 {
 name = topright;
-pos = (322,530);
+pos = (328,530);
 }
 );
 shapes = (
 {
 closed = 1;
 nodes = (
-(200,0,l),
-(350,710,l),
+(206,0,l),
+(356,710,l),
 (156,710,l),
 (6,0,l)
 );
@@ -123,61 +123,61 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(200,0,l),
-(350,710,l),
+(206,0,l),
+(356,710,l),
 (156,710,l),
 (6,0,l)
 );
 }
 );
-width = 319;
+width = 329;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (79,0);
+pos = (81,0);
 },
 {
 name = center;
-pos = (165,405);
+pos = (167,405);
 },
 {
 name = top;
-pos = (229,710);
+pos = (231,710);
 },
 {
 name = topright;
-pos = (263,530);
+pos = (268,530);
 }
 );
 background = {
 anchors = (
 {
 name = bottom;
-pos = (79,0);
+pos = (81,0);
 },
 {
 name = center;
-pos = (165,405);
+pos = (167,405);
 },
 {
 name = top;
-pos = (229,710);
+pos = (231,710);
 },
 {
 name = topright;
-pos = (263,530);
+pos = (268,530);
 }
 );
 shapes = (
 {
 closed = 1;
 nodes = (
-(121,0,l),
-(271,710,l),
-(187,710,l),
-(37,0,l)
+(125,0,l),
+(275,710,l),
+(188,710,l),
+(38,0,l)
 );
 }
 );
@@ -187,14 +187,14 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(121,0,l),
-(271,710,l),
-(187,710,l),
-(37,0,l)
+(125,0,l),
+(275,710,l),
+(188,710,l),
+(38,0,l)
 );
 }
 );
-width = 269;
+width = 277;
 }
 );
 metricLeft = H;

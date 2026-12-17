@@ -10,11 +10,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (233,0);
+pos = (245,0);
 ref = dieresiscomb.ss08;
 }
 );
-width = 777;
+width = 800;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -23,11 +23,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (198,0);
+pos = (211,0);
 ref = dieresiscomb.ss08;
 }
 );
-width = 869;
+width = 895;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (228,0);
+pos = (240,0);
 ref = dieresiscomb.ss08;
 }
 );
-width = 819;
+width = 844;
 }
 );
 }

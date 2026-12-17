@@ -10,11 +10,11 @@ shapes = (
 ref = U;
 },
 {
-pos = (221,180);
+pos = (231,180);
 ref = hungarumlautcomb;
 }
 );
-width = 662;
+width = 682;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -23,11 +23,11 @@ shapes = (
 ref = U;
 },
 {
-pos = (150,170);
+pos = (161,170);
 ref = hungarumlautcomb;
 }
 );
-width = 713;
+width = 734;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = U;
 },
 {
-pos = (197,180);
+pos = (207,180);
 ref = hungarumlautcomb;
 }
 );
-width = 689;
+width = 710;
 }
 );
 unicode = 368;

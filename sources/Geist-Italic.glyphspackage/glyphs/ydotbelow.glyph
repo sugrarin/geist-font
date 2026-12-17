@@ -11,11 +11,11 @@ ref = y;
 },
 {
 alignment = -1;
-pos = (279,0);
+pos = (288,0);
 ref = dotbelowcomb;
 }
 );
-width = 496;
+width = 511;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -25,11 +25,11 @@ ref = y;
 },
 {
 alignment = -1;
-pos = (305,0);
+pos = (315,0);
 ref = dotbelowcomb;
 }
 );
-width = 524;
+width = 540;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -39,11 +39,11 @@ ref = y;
 },
 {
 alignment = -1;
-pos = (395,10);
+pos = (408,10);
 ref = dotbelowcomb;
 }
 );
-width = 602;
+width = 620;
 }
 );
 metricLeft = y;

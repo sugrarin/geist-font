@@ -9,11 +9,11 @@ shapes = (
 ref = "ka-cy";
 },
 {
-pos = (201,0);
+pos = (207,0);
 ref = acutecomb;
 }
 );
-width = 501;
+width = 516;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -22,11 +22,11 @@ shapes = (
 ref = "ka-cy";
 },
 {
-pos = (213,0);
+pos = (221,0);
 ref = acutecomb;
 }
 );
-width = 677;
+width = 697;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -35,11 +35,11 @@ shapes = (
 ref = "ka-cy";
 },
 {
-pos = (208,0);
+pos = (215,0);
 ref = acutecomb;
 }
 );
-width = 555;
+width = 572;
 }
 );
 unicode = 1116;

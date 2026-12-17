@@ -8,7 +8,7 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (493,710);
+pos = (503,710);
 }
 );
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -16,23 +16,23 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(643,0,l),
-(793,710,l),
-(763,710,l),
-(613,0,l)
+(662,0,l),
+(812,710,l),
+(781,710,l),
+(631,0,l)
 );
 },
 {
 ref = "Softsign-cy";
 }
 );
-width = 795;
+width = 819;
 },
 {
 anchors = (
 {
 name = top;
-pos = (572,710);
+pos = (585,710);
 }
 );
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -40,23 +40,23 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(836,0,l),
-(986,710,l),
-(791,710,l),
-(641,0,l)
+(861,0,l),
+(1011,710,l),
+(810,710,l),
+(660,0,l)
 );
 },
 {
 ref = "Softsign-cy";
 }
 );
-width = 955;
+width = 984;
 },
 {
 anchors = (
 {
 name = top;
-pos = (521,710);
+pos = (532,710);
 }
 );
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -64,17 +64,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(704,0,l),
-(854,710,l),
-(768,710,l),
-(618,0,l)
+(725,0,l),
+(875,710,l),
+(787,710,l),
+(637,0,l)
 );
 },
 {
 ref = "Softsign-cy";
 }
 );
-width = 852;
+width = 878;
 }
 );
 metricLeft = H;

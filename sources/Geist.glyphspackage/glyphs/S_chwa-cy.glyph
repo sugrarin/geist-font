@@ -8,7 +8,7 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (351,710);
+pos = (362,710);
 }
 );
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -17,13 +17,13 @@ shapes = (
 ref = Schwa;
 }
 );
-width = 701;
+width = 722;
 },
 {
 anchors = (
 {
 name = top;
-pos = (394,710);
+pos = (406,710);
 }
 );
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -32,13 +32,13 @@ shapes = (
 ref = Schwa;
 }
 );
-width = 787;
+width = 811;
 },
 {
 anchors = (
 {
 name = top;
-pos = (357,710);
+pos = (368,710);
 }
 );
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -47,7 +47,7 @@ shapes = (
 ref = Schwa;
 }
 );
-width = 713;
+width = 734;
 }
 );
 unicode = 1240;

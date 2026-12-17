@@ -6,48 +6,48 @@ layers = (
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
-pos = (711,0);
+pos = (732,0);
 ref = N;
 scale = (-1,1);
 },
 {
-pos = (212,180);
+pos = (223,180);
 ref = gravecomb;
 }
 );
-width = 711;
+width = 732;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
 alignment = -1;
-pos = (738,0);
+pos = (760,0);
 ref = N;
 scale = (-1,1);
 },
 {
-pos = (187,180);
+pos = (198,180);
 ref = gravecomb;
 }
 );
-width = 738;
+width = 760;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
 alignment = -1;
-pos = (755,0);
+pos = (778,0);
 ref = N;
 scale = (-1,1);
 },
 {
-pos = (196,170);
+pos = (207,170);
 ref = gravecomb;
 }
 );
-width = 755;
+width = 778;
 }
 );
 unicode = 1037;

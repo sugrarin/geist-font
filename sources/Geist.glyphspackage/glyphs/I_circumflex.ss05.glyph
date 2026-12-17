@@ -10,11 +10,11 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (12,180);
+pos = (17,180);
 ref = circumflexcomb;
 }
 );
-width = 320;
+width = 330;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -23,11 +23,11 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (30,170);
+pos = (38,170);
 ref = circumflexcomb;
 }
 );
-width = 503;
+width = 518;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (32,180);
+pos = (38,180);
 ref = circumflexcomb;
 }
 );
-width = 426;
+width = 439;
 }
 );
 }

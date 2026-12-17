@@ -10,15 +10,15 @@ shapes = (
 ref = a;
 },
 {
-pos = (197,0);
+pos = (205,0);
 ref = dotbelowcomb;
 },
 {
-pos = (116,0);
+pos = (124,0);
 ref = circumflexcomb;
 }
 );
-width = 539;
+width = 555;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -27,15 +27,15 @@ shapes = (
 ref = a;
 },
 {
-pos = (179,0);
+pos = (187,0);
 ref = dotbelowcomb;
 },
 {
-pos = (97,0);
+pos = (105,0);
 ref = circumflexcomb;
 }
 );
-width = 551;
+width = 568;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -44,15 +44,15 @@ shapes = (
 ref = a;
 },
 {
-pos = (199,0);
+pos = (208,0);
 ref = dotbelowcomb;
 },
 {
-pos = (88,0);
+pos = (97,0);
 ref = circumflexcomb;
 }
 );
-width = 623;
+width = 642;
 }
 );
 unicode = 7853;

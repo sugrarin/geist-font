@@ -8,52 +8,52 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (271,530);
+pos = (279,530);
 }
 );
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
-pos = (541,0);
+pos = (557,0);
 ref = "ereversed-cy";
 scale = (-1,1);
 }
 );
-width = 541;
+width = 557;
 },
 {
 anchors = (
 {
 name = top;
-pos = (319,540);
+pos = (329,540);
 }
 );
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
-pos = (642,0);
+pos = (661,0);
 ref = "ereversed-cy";
 scale = (-1,1);
 }
 );
-width = 642;
+width = 661;
 },
 {
 anchors = (
 {
 name = top;
-pos = (279,530);
+pos = (287,530);
 }
 );
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
-pos = (556,0);
+pos = (573,0);
 ref = "ereversed-cy";
 scale = (-1,1);
 }
 );
-width = 556;
+width = 573;
 }
 );
 unicode = 1108;

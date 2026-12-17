@@ -10,11 +10,11 @@ shapes = (
 ref = "Ge-cy";
 },
 {
-pos = (237,180);
+pos = (243,180);
 ref = acutecomb;
 }
 );
-width = 523;
+width = 539;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -23,11 +23,11 @@ shapes = (
 ref = "Ge-cy";
 },
 {
-pos = (201,170);
+pos = (208,170);
 ref = acutecomb;
 }
 );
-width = 569;
+width = 586;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = "Ge-cy";
 },
 {
-pos = (227,180);
+pos = (233,180);
 ref = acutecomb;
 }
 );
-width = 540;
+width = 556;
 }
 );
 unicode = 1027;

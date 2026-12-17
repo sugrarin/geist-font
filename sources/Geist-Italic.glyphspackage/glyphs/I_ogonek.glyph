@@ -11,11 +11,11 @@ ref = I;
 },
 {
 anchor = ogonek;
-pos = (-12,0);
+pos = (-10,0);
 ref = ogonekcomb;
 }
 );
-width = 225;
+width = 232;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -25,11 +25,11 @@ ref = I;
 },
 {
 anchor = ogonek;
-pos = (13,0);
+pos = (19,0);
 ref = ogonekcomb;
 }
 );
-width = 321;
+width = 331;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -39,11 +39,11 @@ ref = I;
 },
 {
 anchor = ogonek;
-pos = (-10,0);
+pos = (-6,0);
 ref = ogonekcomb;
 }
 );
-width = 271;
+width = 279;
 }
 );
 unicode = 302;

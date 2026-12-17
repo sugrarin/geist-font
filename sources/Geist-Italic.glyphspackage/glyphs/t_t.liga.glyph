@@ -7,39 +7,39 @@ layers = (
 anchors = (
 {
 name = bottom_1;
-pos = (96,0);
+pos = (99,0);
 },
 {
 name = bottom_2;
-pos = (399,0);
+pos = (411,0);
 },
 {
 name = caret_1;
-pos = (303,0);
+pos = (312,0);
 },
 {
 name = center_1;
-pos = (152,265);
+pos = (155,265);
 },
 {
 name = center_2;
-pos = (455,265);
+pos = (467,265);
 },
 {
 name = top_1;
-pos = (235,654);
+pos = (238,654);
 },
 {
 name = top_2;
-pos = (538,654);
+pos = (550,654);
 },
 {
 name = topright_1;
-pos = (642,530);
+pos = (658,530);
 },
 {
 name = topright_2;
-pos = (642,530);
+pos = (658,530);
 }
 );
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -50,49 +50,49 @@ ref = t;
 },
 {
 alignment = -1;
-pos = (250,0);
+pos = (258,0);
 ref = t;
 }
 );
-width = 606;
+width = 624;
 },
 {
 anchors = (
 {
 name = bottom_1;
-pos = (166,0);
+pos = (171,0);
 },
 {
 name = bottom_2;
-pos = (613,0);
+pos = (631,0);
 },
 {
 name = caret_1;
-pos = (446.5,0);
+pos = (460,0);
 },
 {
 name = center_1;
-pos = (223,270);
+pos = (228,270);
 },
 {
 name = center_2;
-pos = (670,270);
+pos = (688,270);
 },
 {
 name = top_1;
-pos = (307,667);
+pos = (312,667);
 },
 {
 name = top_2;
-pos = (754,667);
+pos = (772,667);
 },
 {
 name = topright_1;
-pos = (930,540);
+pos = (954,540);
 },
 {
 name = topright_2;
-pos = (930,540);
+pos = (954,540);
 }
 );
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -103,49 +103,49 @@ ref = t;
 },
 {
 alignment = -1;
-pos = (409,0);
+pos = (421,0);
 ref = t;
 }
 );
-width = 893;
+width = 920;
 },
 {
 anchors = (
 {
 name = bottom_1;
-pos = (119,0);
+pos = (123,0);
 },
 {
 name = bottom_2;
-pos = (468,0);
+pos = (482,0);
 },
 {
 name = caret_1;
-pos = (349,0);
+pos = (359,0);
 },
 {
 name = center_1;
-pos = (175,265);
+pos = (179,265);
 },
 {
 name = center_2;
-pos = (524,265);
+pos = (538,265);
 },
 {
 name = top_1;
-pos = (258,654);
+pos = (262,654);
 },
 {
 name = top_2;
-pos = (607,654);
+pos = (621,654);
 },
 {
 name = topright_1;
-pos = (734,530);
+pos = (753,530);
 },
 {
 name = topright_2;
-pos = (734,530);
+pos = (753,530);
 }
 );
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -156,11 +156,11 @@ ref = t;
 },
 {
 alignment = -1;
-pos = (301,0);
+pos = (310,0);
 ref = t;
 }
 );
-width = 698;
+width = 719;
 }
 );
 metricLeft = t;

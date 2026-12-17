@@ -11,11 +11,11 @@ shapes = (
 ref = L;
 },
 {
-pos = (310,0);
+pos = (320,0);
 ref = caroncomb.alt;
 }
 );
-width = 550;
+width = 566;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -24,11 +24,11 @@ shapes = (
 ref = L;
 },
 {
-pos = (320,0);
+pos = (330,0);
 ref = caroncomb.alt;
 }
 );
-width = 595;
+width = 613;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -37,11 +37,11 @@ shapes = (
 ref = L;
 },
 {
-pos = (350,0);
+pos = (361,0);
 ref = caroncomb.alt;
 }
 );
-width = 580;
+width = 597;
 }
 );
 unicode = 317;

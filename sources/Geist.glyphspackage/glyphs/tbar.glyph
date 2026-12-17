@@ -11,11 +11,11 @@ shapes = (
 ref = t;
 },
 {
-pos = (-114,-24);
+pos = (-108,-24);
 ref = strokeshortcomb;
 }
 );
-width = 352;
+width = 363;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -24,12 +24,12 @@ shapes = (
 ref = t;
 },
 {
-pos = (-48,-29);
+pos = (-41,-29);
 ref = strokeshortcomb;
 scale = (1.04,1);
 }
 );
-width = 480;
+width = 494;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -38,11 +38,11 @@ shapes = (
 ref = t;
 },
 {
-pos = (-71,-60);
+pos = (-65,-60);
 ref = strokeshortcomb;
 }
 );
-width = 392;
+width = 404;
 }
 );
 metricLeft = t;

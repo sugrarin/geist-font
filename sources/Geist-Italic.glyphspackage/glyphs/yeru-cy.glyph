@@ -11,11 +11,11 @@ shapes = (
 ref = "softsign-cy";
 },
 {
-pos = (484,0);
+pos = (499,0);
 ref = idotless;
 }
 );
-width = 684;
+width = 705;
 },
 {
 background = {
@@ -23,10 +23,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(809,0,l),
-(923,540,l),
-(728,540,l),
-(614,0,l)
+(833,0,l),
+(947,540,l),
+(746,540,l),
+(632,0,l)
 );
 }
 );
@@ -37,11 +37,11 @@ shapes = (
 ref = "softsign-cy";
 },
 {
-pos = (578,0);
+pos = (595,0);
 ref = idotless;
 }
 );
-width = 884;
+width = 911;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -50,11 +50,11 @@ shapes = (
 ref = "softsign-cy";
 },
 {
-pos = (506,0);
+pos = (521,0);
 ref = idotless;
 }
 );
-width = 750;
+width = 772;
 }
 );
 metricLeft = "softsign-cy";
