@@ -452,6 +452,9 @@ sub aogonek by aogonek.ss01;
 sub aring by aring.ss01;
 sub atilde by atilde.ss01;
 sub a-cy by a-cy.ss01;
+sub ahookabove by ahookabove.ss01;
+sub abrevehookabove by abrevehookabove.ss01;
+sub acircumflexhookabove by acircumflexhookabove.ss01;
 ";
 labels = (
 {

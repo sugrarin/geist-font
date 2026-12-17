@@ -1,46 +1,46 @@
 {
 glyphname = abrevehookabove;
 kernLeft = a;
-kernRight = l;
+kernRight = n;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
 shapes = (
 {
-ref = a.ss01;
+ref = a;
 },
 {
-pos = (80,20);
+pos = (79,20);
 ref = brevecomb_hookabovecomb;
 }
 );
-width = 544;
+width = 520;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
 shapes = (
 {
-ref = a.ss01;
+ref = a;
 },
 {
-pos = (93,10);
+pos = (68,10);
 ref = brevecomb_hookabovecomb;
 }
 );
-width = 560;
+width = 549;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
-ref = a.ss01;
+ref = a;
 },
 {
-pos = (98,6);
+pos = (74,6);
 ref = brevecomb_hookabovecomb;
 }
 );
-width = 621;
+width = 605;
 }
 );
 unicode = 7859;
