@@ -50,6 +50,6 @@ width = 667;
 }
 );
 metricLeft = d;
-metricRight = lcaron;
+metricRight = lcaron.ss03;
 unicode = 271;
 }

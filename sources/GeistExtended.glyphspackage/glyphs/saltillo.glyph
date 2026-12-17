@@ -54,7 +54,7 @@ nodes = (
 width = 249;
 }
 );
-metricLeft = l;
-metricRight = "=|l";
+metricLeft = l.ss03;
+metricRight = "=|l.ss03";
 unicode = 42892;
 }

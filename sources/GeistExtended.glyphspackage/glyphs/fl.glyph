@@ -17,7 +17,7 @@ ref = f;
 },
 {
 pos = (363,0);
-ref = l;
+ref = l.ss03;
 }
 );
 width = 607;
@@ -36,7 +36,7 @@ ref = f;
 },
 {
 pos = (386,0);
-ref = l;
+ref = l.ss03;
 }
 );
 width = 661;
@@ -55,13 +55,13 @@ ref = f;
 },
 {
 pos = (483,0);
-ref = l;
+ref = l.ss03;
 }
 );
 width = 836;
 }
 );
 metricLeft = f;
-metricRight = l;
+metricRight = l.ss03;
 unicode = 64258;
 }

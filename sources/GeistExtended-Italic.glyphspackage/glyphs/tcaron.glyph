@@ -62,6 +62,6 @@ width = 359;
 }
 );
 metricLeft = t;
-metricRight = "=lcaron+10";
+metricRight = "=lcaron.ss03+10";
 unicode = 357;
 }

@@ -1,7 +1,7 @@
 {
 glyphname = lcommaaccent;
-kernLeft = l;
-kernRight = l;
+kernLeft = b;
+kernRight = d;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -10,11 +10,11 @@ shapes = (
 ref = l;
 },
 {
-pos = (61,0);
+pos = (27,0);
 ref = commaaccentcomb;
 }
 );
-width = 244;
+width = 229;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -23,11 +23,11 @@ shapes = (
 ref = l;
 },
 {
-pos = (79,0);
+pos = (41,0);
 ref = commaaccentcomb;
 }
 );
-width = 353;
+width = 328;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = l;
 },
 {
-pos = (57,0);
+pos = (25,0);
 ref = commaaccentcomb;
 }
 );
-width = 275;
+width = 276;
 }
 );
 unicode = 316;

@@ -587,5 +587,5 @@ width = 560;
 }
 );
 metricLeft = "=o+4";
-metricRight = "=l+2";
+metricRight = "=l.ss03+2";
 }

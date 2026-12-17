@@ -1,8 +1,8 @@
 {
 color = 4;
 glyphname = lslash.ss03;
-kernLeft = b;
-kernRight = d;
+kernLeft = l;
+kernRight = l;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -11,11 +11,11 @@ shapes = (
 ref = l.ss03;
 },
 {
-pos = (-26,-46);
+pos = (-14,-46);
 ref = slashshortcomb;
 }
 );
-width = 229;
+width = 244;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -24,11 +24,11 @@ shapes = (
 ref = l.ss03;
 },
 {
-pos = (-53,-17);
+pos = (-35,-17);
 ref = slashshortcomb;
 }
 );
-width = 328;
+width = 353;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -37,13 +37,13 @@ shapes = (
 ref = l.ss03;
 },
 {
-pos = (-17,16);
+pos = (-30,16);
 ref = slashshortcomb;
 }
 );
-width = 276;
+width = 275;
 }
 );
-metricLeft = l;
-metricRight = l;
+metricLeft = "=l-70";
+metricRight = "=l-10";
 }
