@@ -393,6 +393,14 @@ code = "sub periodcentered.loclCAT by periodcentered.loclCAT.case;
 sub strokeshortcomb by strokeshortcomb.case;
 sub slashshortcomb by slashshortcomb.case;
 sub slashlongcomb by slashlongcomb.case;
+sub colon by colon.case;
+sub semicolon by semicolon.case;
+sub hyphen by hyphen.case;
+sub endash by endash.case;
+sub plus by plus.case;
+sub minus by minus.case;
+sub multiply by multiply.case;
+sub equal by equal.case;
 ";
 tag = case;
 },
@@ -665,6 +673,8 @@ sub dotbelowcomb by dotbelowcomb.ss08;
 sub dieresiscomb.narrow by dieresiscomb.narrow.ss08;
 sub dieresis by dieresis.ss08;
 sub dotaccent by dotaccent.ss08;
+sub colon.case by colon.case.ss08;
+sub semicolon.case by semicolon.case.ss08;
 ";
 labels = (
 {
@@ -753,6 +763,18 @@ sub v [@Numbers zero.ss09] zero' by zero.ss09;
 sub v [@Numbers zero.ss09] [@Numbers zero.ss09 period hyphen] zero' by zero.ss09;
 sub v [@Numbers zero.ss09] [@Numbers zero.ss09 period hyphen] [@Numbers zero.ss09 period hyphen] zero' by zero.ss09;";
 tag = ss11;
+},
+{
+code = "@LiningGlyphs = [A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Etilde Schwa F G Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Gmacron Gstroke H Hbar Hcircumflex I IJ Iacute Icircumflex Idieresis Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J Jcircumflex K Kcaron Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scircumflex Scommaaccent Germandbls T Tbar Tcaron Tcedilla Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ytilde Z Zacute Zcaron Zdotaccent Saltillo Lcommaaccent.loclMAH Ncommaaccent.loclMAH R.ss04 Racute.ss04 Rcaron.ss04 Rcommaaccent.ss04 I.ss05 Iacute.ss05 Icircumflex.ss05 Idieresis.ss05 Idotaccent.ss05 Idotbelow.ss05 Igrave.ss05 Imacron.ss05 Iogonek.ss05 Itilde.ss05 G.ss06 Gbreve.ss06 Gcircumflex.ss06 Gcommaaccent.ss06 Gdotaccent.ss06 Gmacron.ss06 Abrevedotbelow.ss08 Adieresis.ss08 Adotbelow.ss08 Cdotaccent.ss08 Ecircumflexdotbelow.ss08 Edieresis.ss08 Edotaccent.ss08 Edotbelow.ss08 Gdotaccent.ss08 Idieresis.ss08 Idotaccent.ss08 Idotbelow.ss08 Ocircumflexdotbelow.ss08 Odieresis.ss08 Ohorndotbelow.ss08 Udieresis.ss08 Udotbelow.ss08 Uhorndotbelow.ss08 Wdieresis.ss08 Ydieresis.ss08 Ydotbelow.ss08 Zdotaccent.ss08 Idieresis.ss05.ss08 Idotaccent.ss05.ss08 Idotbelow.ss05.ss08 Gdotaccent.ss06.ss08 A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gestroke-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Chedescender-cy Shha-cy Palochka-cy Schwa-cy Imacron-cy Obarred-cy Umacron-cy I-cy.ss05 Yi-cy.ss05 Palochka-cy.ss05 Io-cy.ss08 Yi-cy.ss08 Yi-cy.ss05.ss08 Lambda Omega zero one two three four five six seven eight nine zero.ss09 one.ss09 zero.tf one.tf two.tf three.tf four.tf five.tf six.tf seven.tf eight.tf nine.tf];
+@LiningSpaces = [space nbspace];
+@LiningSigns = [colon semicolon colon.ss08 semicolon.ss08 hyphen endash plus minus multiply equal];
+@LiningSignsCase = [colon.case semicolon.case colon.case.ss08 semicolon.case.ss08 hyphen.case endash.case plus.case minus.case multiply.case equal.case];
+sub @LiningGlyphs @LiningSigns' @LiningGlyphs by @LiningSignsCase;
+sub @LiningGlyphs @LiningSigns' @LiningSpaces @LiningGlyphs by @LiningSignsCase;
+sub @LiningGlyphs @LiningSpaces @LiningSigns' @LiningGlyphs by @LiningSignsCase;
+sub @LiningGlyphs @LiningSpaces @LiningSigns' @LiningSpaces @LiningGlyphs by @LiningSignsCase;
+";
+tag = calt;
 }
 );
 fontMaster = (
@@ -6398,5 +6420,5 @@ O,
 };
 };
 versionMajor = 1;
-versionMinor = 0;
+versionMinor = 1;
 }
