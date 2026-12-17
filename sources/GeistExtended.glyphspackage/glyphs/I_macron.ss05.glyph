@@ -1,7 +1,7 @@
 {
 glyphname = Imacron.ss05;
-kernLeft = I.ss05;
-kernRight = I.ss05;
+kernLeft = b;
+kernRight = d;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -10,11 +10,11 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (-9,180);
+pos = (-59,180);
 ref = macroncomb;
 }
 );
-width = 330;
+width = 231;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -23,11 +23,11 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (67,170);
+pos = (-27,170);
 ref = macroncomb;
 }
 );
-width = 518;
+width = 330;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -36,11 +36,11 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (41,180);
+pos = (-39,180);
 ref = macroncomb;
 }
 );
-width = 439;
+width = 278;
 }
 );
 }

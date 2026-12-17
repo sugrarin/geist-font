@@ -9,7 +9,20 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (56,180);
+pos = (6,180);
+ref = dieresiscomb.narrow.ss08;
+}
+);
+width = 231;
+},
+{
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+ref = I.ss05;
+},
+{
+pos = (-7,170);
 ref = dieresiscomb.narrow.ss08;
 }
 );
@@ -22,24 +35,13 @@ shapes = (
 ref = I.ss05;
 },
 {
-pos = (67,180);
+pos = (-13,180);
 ref = dieresiscomb.narrow.ss08;
 }
 );
-width = 439;
-},
-{
-layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
-shapes = (
-{
-ref = I.ss05;
-},
-{
-pos = (87,170);
-ref = dieresiscomb.narrow.ss08;
+width = 278;
 }
 );
-width = 518;
-}
-);
+kernLeft = H;
+kernRight = H;
 }

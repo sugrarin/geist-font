@@ -9,6 +9,15 @@ shapes = (
 ref = I.ss05;
 }
 );
+width = 231;
+},
+{
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+ref = I.ss05;
+}
+);
 width = 330;
 },
 {
@@ -18,16 +27,11 @@ shapes = (
 ref = I.ss05;
 }
 );
-width = 439;
-},
-{
-layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
-shapes = (
-{
-ref = I.ss05;
+width = 278;
 }
 );
-width = 518;
-}
-);
+kernLeft = b;
+kernRight = d;
+metricLeft = H;
+metricRight = H;
 }

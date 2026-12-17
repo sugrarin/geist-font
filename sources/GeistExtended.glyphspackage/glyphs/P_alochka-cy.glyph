@@ -1,20 +1,9 @@
 {
 color = 5;
 glyphname = "Palochka-cy";
-kernLeft = b;
-kernRight = d;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
-shapes = (
-{
-ref = I;
-}
-);
-width = 231;
-},
-{
-layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
 shapes = (
 {
 ref = I;
@@ -29,7 +18,16 @@ shapes = (
 ref = I;
 }
 );
-width = 278;
+width = 439;
+},
+{
+layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
+shapes = (
+{
+ref = I;
+}
+);
+width = 518;
 }
 );
 unicode = 1216;

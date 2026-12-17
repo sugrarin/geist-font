@@ -1,8 +1,6 @@
 {
 color = 4;
 glyphname = "Yi-cy";
-kernLeft = b;
-kernRight = d;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -11,11 +9,11 @@ shapes = (
 ref = I;
 },
 {
-pos = (31,180);
+pos = (79,180);
 ref = dieresiscomb.narrow;
 }
 );
-width = 232;
+width = 330;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -24,11 +22,11 @@ shapes = (
 ref = I;
 },
 {
-pos = (30,180);
+pos = (111,180);
 ref = dieresiscomb.narrow;
 }
 );
-width = 279;
+width = 440;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -37,11 +35,11 @@ shapes = (
 ref = I;
 },
 {
-pos = (24,170);
+pos = (117,170);
 ref = dieresiscomb.narrow;
 }
 );
-width = 331;
+width = 518;
 }
 );
 unicode = 1031;

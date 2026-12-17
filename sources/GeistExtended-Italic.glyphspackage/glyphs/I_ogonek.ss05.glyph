@@ -1,7 +1,7 @@
 {
 glyphname = Iogonek.ss05;
-kernLeft = I.ss05;
-kernRight = I.ss05;
+kernLeft = b;
+kernRight = d;
 layers = (
 {
 layerId = "EE2FFE84-06F1-4AFB-BBEC-60D09A436D14";
@@ -11,11 +11,11 @@ ref = I.ss05;
 },
 {
 anchor = ogonek;
-pos = (135,0);
+pos = (-10,0);
 ref = ogonekcomb;
 }
 );
-width = 330;
+width = 232;
 },
 {
 layerId = "3507EE3D-0D92-4546-A145-3A991F0A2B71";
@@ -25,11 +25,11 @@ ref = I.ss05;
 },
 {
 anchor = ogonek;
-pos = (229,0);
+pos = (19,0);
 ref = ogonekcomb;
 }
 );
-width = 518;
+width = 331;
 },
 {
 layerId = "6C190511-B94A-4F5A-B519-D6E9DB0E7B93";
@@ -39,11 +39,11 @@ ref = I.ss05;
 },
 {
 anchor = ogonek;
-pos = (203,0);
+pos = (-6,0);
 ref = ogonekcomb;
 }
 );
-width = 440;
+width = 279;
 }
 );
 }

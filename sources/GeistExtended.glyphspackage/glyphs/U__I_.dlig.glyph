@@ -49,7 +49,7 @@ ref = U;
 },
 {
 pos = (682,0);
-ref = I.ss05;
+ref = I;
 }
 );
 width = 1011;
@@ -100,7 +100,7 @@ ref = U;
 },
 {
 pos = (734,0);
-ref = I.ss05;
+ref = I;
 }
 );
 width = 1252;
@@ -151,7 +151,7 @@ ref = U;
 },
 {
 pos = (710,0);
-ref = I.ss05;
+ref = I;
 }
 );
 width = 1148;

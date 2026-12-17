@@ -286,7 +286,7 @@ nodes = (
 width = 684;
 }
 );
-metricLeft = "=|R";
+metricLeft = "=|R.ss04";
 metricRight = H;
 unicode = 1071;
 }

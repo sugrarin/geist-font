@@ -14,7 +14,7 @@ ref = "Softsign-cy";
 {
 alignment = -1;
 pos = (593,0);
-ref = I;
+ref = I.ss05;
 }
 );
 width = 824;
@@ -29,7 +29,7 @@ ref = "Softsign-cy";
 {
 alignment = -1;
 pos = (659,0);
-ref = I;
+ref = I.ss05;
 }
 );
 width = 989;
@@ -44,7 +44,7 @@ ref = "Softsign-cy";
 {
 alignment = -1;
 pos = (608,0);
-ref = I;
+ref = I.ss05;
 }
 );
 width = 886;
