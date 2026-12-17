@@ -108,7 +108,7 @@ tag = slng;
 }
 );
 date = "2026-02-04 21:10:43 +0000";
-familyName = Geist;
+familyName = "Geist Wider";
 featurePrefixes = (
 {
 automatic = 1;
@@ -1091,7 +1091,7 @@ instances = (
 customParameters = (
 {
 name = fileName;
-value = "Geist[wght]";
+value = "GeistWider[wght]";
 }
 );
 name = Regular;
@@ -6280,5 +6280,5 @@ O,
 };
 };
 versionMajor = 1;
-versionMinor = 900;
+versionMinor = 0;
 }
