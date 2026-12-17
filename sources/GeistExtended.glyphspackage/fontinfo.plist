@@ -2009,6 +2009,7 @@ quotedblright = 20;
 a = -26;
 "el-cy" = -113;
 guillemetleft = -60;
+"@MMK_R_ya-cy" = -30;
 };
 "@MMK_L_seven" = {
 "@MMK_R_A" = -60;
@@ -2120,7 +2121,8 @@ percent = 10;
 "@MMK_R_v" = -82;
 "@MMK_R_x" = -31;
 "@MMK_R_z" = -41;
-"@MMK_R_el-cy" = -30;
+"@MMK_R_el-cy" = -40;
+"@MMK_R_ya-cy" = -25;
 };
 "@MMK_L_z" = {
 "@MMK_R_V" = -31;
@@ -2890,6 +2892,7 @@ quotedblright = 30;
 a = -26;
 "el-cy" = -103;
 guillemetleft = -40;
+"@MMK_R_ya-cy" = -15;
 };
 "@MMK_L_seven" = {
 "@MMK_R_A" = -60;
@@ -3002,7 +3005,8 @@ percent = 10;
 "@MMK_R_v" = -72;
 "@MMK_R_x" = -41;
 "@MMK_R_z" = -31;
-"@MMK_R_el-cy" = -35;
+"@MMK_R_el-cy" = -45;
+"@MMK_R_ya-cy" = -40;
 };
 "@MMK_L_z" = {
 "@MMK_R_V" = -31;
@@ -3772,6 +3776,7 @@ quotedblright = 60;
 a = -26;
 "el-cy" = -52;
 guillemetleft = -20;
+"@MMK_R_ya-cy" = -5;
 };
 "@MMK_L_seven" = {
 "@MMK_R_A" = -40;
@@ -3885,7 +3890,8 @@ percent = 20;
 "@MMK_R_v" = -72;
 "@MMK_R_x" = -52;
 "@MMK_R_z" = -41;
-"@MMK_R_el-cy" = -40;
+"@MMK_R_el-cy" = -50;
+"@MMK_R_ya-cy" = -35;
 };
 "@MMK_L_z" = {
 "@MMK_R_V" = -31;
