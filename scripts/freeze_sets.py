@@ -9,9 +9,11 @@ it, so all relations between drawings stay as they were. Feature code is
 renamed only for the frozen sets whose lookups run before it: a feature that
 runs earlier (tnum before ss09) still sees the default names, as it did when
 the set was switched on. The frozen features keep their code and now turn the
-original shapes back on.
+original shapes back on. Running the script again undoes the swap; --only limits
+it to the given glyphs, with their suffixed variants.
 
     python scripts/freeze_sets.py ss01 ss08 ss09 sources/Geist.glyphspackage sources/Geist-Italic.glyphspackage
+    python scripts/freeze_sets.py --only zero ss09 sources/Geist.glyphspackage
 """
 
 import argparse
@@ -27,6 +29,15 @@ QUOTED = re.compile(r'("(?:[^"\\]|\\.)*")')
 def split_name(name):
     base, *suffixes = name.split('.')
     return base, frozenset(suffixes)
+
+
+def select_names(names, only):
+    if only is None:
+        return set(names)
+    unknown = only - {split_name(name)[0] for name in names}
+    if unknown:
+        raise ValueError(f'no glyphs named {sorted(unknown)}')
+    return {name for name in names if split_name(name)[0] in only}
 
 
 def toggle_map(names, frozen):
@@ -116,14 +127,15 @@ def rename_kerning(kerning, mapping):
     }
 
 
-def freeze(package, frozen):
+def freeze(package, frozen, only=None):
     package = Path(package)
     paths, glyphs = {}, {}
     for path in sorted((package / 'glyphs').glob('*.glyph')):
         glyph = glyphs_plist.load(path)
         paths[glyph['glyphname']] = path
         glyphs[glyph['glyphname']] = glyph
-    mapping = toggle_map(set(glyphs), frozen)
+    names = select_names(glyphs, only)
+    mapping = toggle_map(names, frozen)
 
     for name, glyph in swap_glyphs(glyphs, mapping).items():
         if glyph != glyphs[name]:
@@ -132,7 +144,7 @@ def freeze(package, frozen):
     fontinfo_path = package / 'fontinfo.plist'
     fontinfo = glyphs_plist.load(fontinfo_path)
     features = fontinfo['features']
-    maps = feature_maps([f['tag'] for f in features], set(glyphs), frozen)
+    maps = feature_maps([f['tag'] for f in features], names, frozen)
     for feature in features:
         feature['code'] = rename_tokens(feature['code'], maps[feature['tag']])
     users = class_users(features)
@@ -154,10 +166,12 @@ def freeze(package, frozen):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('items', nargs='+', help='feature tags, then .glyphspackage paths')
+    parser.add_argument('--only', action='append', metavar='GLYPH', help='swap only this glyph; repeatable')
     args = parser.parse_args()
+    only = set(args.only) if args.only else None
     frozen = {item for item in args.items if not item.endswith('.glyphspackage')}
     for package in (item for item in args.items if item.endswith('.glyphspackage')):
-        mapping = freeze(package, frozen)
+        mapping = freeze(package, frozen, only)
         print(f'{package}: swapped {len(mapping)} glyphs')
 
 

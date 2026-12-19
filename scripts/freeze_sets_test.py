@@ -1,6 +1,6 @@
 import unittest
 
-from freeze_sets import feature_maps, rename_tokens, toggle_map
+from freeze_sets import feature_maps, rename_tokens, select_names, toggle_map
 
 
 class ToggleMapTest(unittest.TestCase):
@@ -29,6 +29,21 @@ class ToggleMapTest(unittest.TestCase):
     def test_incomplete_combination_is_rejected(self):
         with self.assertRaises(ValueError):
             toggle_map({'adieresis', 'adieresis.ss01', 'adieresis.ss08'}, {'ss01', 'ss08'})
+
+
+class SelectNamesTest(unittest.TestCase):
+    names = {'zero', 'zero.ss09', 'zero.tf', 'one', 'one.ss09'}
+
+    def test_all_names_without_a_filter(self):
+        self.assertEqual(select_names(self.names, None), self.names)
+
+    def test_only_the_given_glyphs_are_swapped(self):
+        mapping = toggle_map(select_names(self.names, {'zero'}), {'ss09'})
+        self.assertEqual(mapping, {'zero': 'zero.ss09', 'zero.ss09': 'zero'})
+
+    def test_unknown_glyph_is_rejected(self):
+        with self.assertRaises(ValueError):
+            select_names(self.names, {'nul'})
 
 
 class FeatureMapsTest(unittest.TestCase):
